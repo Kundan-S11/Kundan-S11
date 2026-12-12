@@ -79,14 +79,6 @@ I regularly participate in hackathons and team-based problem-solving events, inc
 - **Smart India Hackathon (SIH):** Collaborated with a team to work on a problem statement and develop a solution prototype.
 - **Other Hackathons:** Participated in multiple events, contributing to ideation, development, and prototyping.
 
-> Project details and team contributions are shared only with permission. Below are placeholders for adding specific information.
-
-- **Hackathon / Project:** [Add hackathon or project details here]
-- **My Role:** [Add your role here]
-- **Technologies Used:** [Add technologies here]
-- **Outcome / Learning:** [Add outcome or key learning here]
-
----
 
 ## Currently Exploring
 
@@ -134,15 +126,6 @@ I regularly participate in hackathons and team-based problem-solving events, inc
 - **Smart India Hackathon (SIH):** Collaborated with a team to work on a problem statement and develop a solution prototype.
 - **Other Hackathons:** Participated in multiple events, contributing to ideation, development, and prototyping.
 
-> Project details and team contributions are shared only with permission. Below are placeholders for adding specific information.
-
-- **Hackathon / Project:** [Add hackathon or project details here]
-- **My Role:** [Add your role here]
-- **Technologies Used:** [Add technologies here]
-- **Outcome / Learning:** [Add outcome or key learning here]
-
----
-
 ## Currently Exploring
 
 - Advanced **ESP32-based IoT projects**
@@ -158,21 +141,21 @@ I'm always happy to connect with fellow developers, makers, and collaborators.
 
 - **GitHub:** [github.com/Kundan-511](https://github.com/Kundan-511)
 - **LinkedIn:** [linkedin.com/in/16-ks](https://www.linkedin.com/in/16-ks/) 
-- **Email:** [](16kundansharma@gmail.com)
+- **Email:** [16kundansharma@gmail.com]
 
 ---
 
 <p align="center">
   <i>Learning, building, and improving — one project at a time.</i>
 </p>
-- **Email:** [Add your email address here]
+- **Email:** [16kundansharma@gmail.com]
 
 ---
 
 <p align="center">
   <i>Learning, building, and improving — one project at a time.</i>
 </p>
-- **Email:** [Add your email address here]
+- **Email:** [16kundansharma@gmail.com]
 
 ---
 
